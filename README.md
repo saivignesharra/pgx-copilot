@@ -79,9 +79,9 @@ flowchart LR
 ## Quick start
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 ./scripts/fetch_data.sh && python scripts/build_db.py   # CPIC data, pinned version
-uvicorn api.main:app                                    # http://localhost:8000
+uvicorn backend.main:app        # website: localhost:8000, app: localhost:8000/app
 ```
 
 The original Streamlit prototype still works: `streamlit run ui/app.py`.
@@ -103,7 +103,7 @@ Without a model, everything works except chat; reports use the template.
 docker compose up --build
 docker compose exec ollama ollama pull qwen2.5:7b    # first run only
 ```
-App and API on `:8000` (API docs at `/docs`), Ollama on `:11434`.
+Website on `:8000`, app on `:8000/app`, API docs at `/docs`, Ollama on `:11434`.
 
 ## The app
 
@@ -168,7 +168,7 @@ Built with plain HTML, CSS and JavaScript served by FastAPI — no build step. T
 ```
 engine/    deterministic: db, phenotype, match, report, inputs
 agent/     knowledge (BM25), tools, MCP server, LLM client, report, verifier, chat, PDF
-api/       FastAPI
+backend/   FastAPI app (API + serves web app and website)
 site/      public website (static, GitHub Pages ready)
 web/       web app (HTML/CSS/JS, illustrations, fonts)
 ui/        Streamlit prototype

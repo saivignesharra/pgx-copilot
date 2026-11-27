@@ -10,7 +10,7 @@ from agent.chat import ask
 from agent.mcp_server import mcp
 from agent.report import write_report
 from agent.verify import verify
-from api.main import app
+from backend.main import app
 from engine.report import analyse
 
 PATIENT = {

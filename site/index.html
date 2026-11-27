@@ -44,9 +44,10 @@ html,body{overflow-x:clip}
     <a href="#how" style="text-decoration: none; color: #4A4A52">How it works</a>
     <a href="#features" style="text-decoration: none; color: #4A4A52">Features</a>
     <a href="#results" style="text-decoration: none; color: #4A4A52">Results</a>
+    <a href="#demo" style="text-decoration: none; color: #4A4A52">Demo</a>
     <a href="#start" style="text-decoration: none; color: #4A4A52">Get started</a>
   </nav>
-  <a href="#demo" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 999px; background: #1C1C21; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 15px">Watch the demo</a>
+  <a href="/app" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 999px; background: #1C1C21; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 15px">Open the app</a>
 </header>
 
 <!-- hero -->
@@ -57,7 +58,7 @@ html,body{overflow-x:clip}
       <h1 style="margin: 0; font-size: clamp(40px, 6vw, 64px); line-height: 1.04; font-weight: 300; letter-spacing: -0.03em; max-width: 12ch">Know which medicines a patient's genes make risky.</h1>
       <p style="margin: 24px 0 0; font-size: 19px; line-height: 1.55; color: #4A4A52; max-width: 46ch">PGx Copilot reads a genetic test and a medication list, flags each drug–gene risk, and returns CPIC's exact recommendation with its evidence and source. A language model explains it. It never decides it.</p>
       <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px">
-        <a href="#start" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 999px; background: #F2622E; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 16px">Run it locally</a>
+        <a href="/app" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 999px; background: #F2622E; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 16px">Try the live app</a>
         <a href="#results" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 999px; background: #FFFFFF; color: #1C1C21; text-decoration: none; font-weight: 500; font-size: 16px; box-shadow: inset 0 0 0 1px #E3E3E6">See the results</a>
       </div>
       <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 28px; font-size: 13px; color: #4A4A52">
@@ -229,7 +230,7 @@ html,body{overflow-x:clip}
       <pre style="margin: 0; padding: 24px; border-radius: 20px; background: #1C1C21; color: #F4F4F5; font-size: 14px; line-height: 1.8; overflow-x: auto; white-space: pre"><span style="color: #85858D">python -m venv .venv</span>
 .venv\Scripts\activate
 pip install -r requirements.txt
-python -m uvicorn api.main:app
+python -m uvicorn backend.main:app
 <span style="color: #85858D">ollama pull qwen2.5:7b   # optional, for chat</span></pre>
       <p style="margin: 14px 0 0; color: #8B8B93; font-size: 14px">Then open localhost:8000. On macOS or Linux, activate with source .venv/bin/activate.</p>
     </div>

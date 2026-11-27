@@ -3,7 +3,7 @@
 It answers report prompts with a faithful summary built from the findings it receives,
 and answers chat by calling get_recommendation once.
 Run:  uvicorn scripts.mock_llm:app --port 11500
-Then: PGX_LLM_URL=http://localhost:11500/v1 uvicorn api.main:app
+Then: PGX_LLM_URL=http://localhost:11500/v1 uvicorn backend.main:app
 """
 import json
 

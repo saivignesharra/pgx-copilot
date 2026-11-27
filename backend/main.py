@@ -1,4 +1,4 @@
-"""HTTP API + web app.  Run:  uvicorn api.main:app --reload   →  http://localhost:8000"""
+"""HTTP API, web app and website.  Run:  uvicorn backend.main:app  →  localhost:8000 (site), /app (app)"""
 import json
 from pathlib import Path
 
@@ -11,7 +11,7 @@ from agent import chat, tools
 from agent.llm import LLM
 from agent.pdf import build_pdf
 from agent.report import write_report
-from api.genes import diplotype_options, gene_cards
+from backend.genes import diplotype_options, gene_cards
 from engine import db, inputs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -135,11 +135,24 @@ def upload(f: Upload):
         raise HTTPException(422, f"Couldn't read {f.filename}: {e}")
 
 
-# ---------- web app ----------
+# ---------- website at /, web app at /app ----------
+
+SITE = ROOT / "site"
 
 if WEB.exists():
     app.mount("/static", StaticFiles(directory=WEB), name="static")
 
+    @app.get("/app", include_in_schema=False)
+    def web_app():
+        return FileResponse(WEB / "index.html")
+
+if SITE.exists():
+    app.mount("/assets", StaticFiles(directory=SITE / "assets"), name="site-assets")
+
+    @app.get("/", include_in_schema=False)
+    def home():
+        return FileResponse(SITE / "index.html")
+elif WEB.exists():
     @app.get("/", include_in_schema=False)
     def home():
         return FileResponse(WEB / "index.html")

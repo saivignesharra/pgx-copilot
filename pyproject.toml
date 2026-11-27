@@ -1,0 +1,15 @@
+[project]
+name = "pgx-copilot"
+version = "1.0.0"
+description = "Glass-box pharmacogenomics decision support built on CPIC guidelines"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "rank-bm25",
+    "reportlab",
+]
+
+[tool.vercel]
+entrypoint = "backend.main:app"

@@ -1,14 +1,17 @@
 """Web app API: the endpoints the front end uses."""
 from fastapi.testclient import TestClient
 
-from api.main import app
+from backend.main import app
 
 client = TestClient(app)
 
 
-def test_home_serves_the_app():
-    r = client.get("/")
-    assert r.status_code == 200 and "PGx Copilot" in r.text
+def test_website_at_root_and_app_at_app():
+    site = client.get("/")
+    assert site.status_code == 200 and "Know which medicines" in site.text
+    assert client.get("/assets/favicon.svg").status_code == 200
+    app_page = client.get("/app")
+    assert app_page.status_code == 200 and "/static/app.js" in app_page.text
     assert client.get("/static/app.js").status_code == 200
 
 

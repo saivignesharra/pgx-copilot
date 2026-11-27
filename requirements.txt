@@ -1,8 +1,5 @@
-mcp>=2.0
-rank-bm25
 fastapi
 uvicorn
 httpx
-streamlit
+rank-bm25
 reportlab
-pytest
