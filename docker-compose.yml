@@ -1,0 +1,17 @@
+# docker compose up --build        → http://localhost:8000
+# first run only:  docker compose exec ollama ollama pull qwen2.5:7b
+services:
+  app:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      PGX_LLM_URL: http://ollama:11434/v1
+    depends_on: [ollama]
+
+  ollama:
+    image: ollama/ollama
+    ports: ["11434:11434"]
+    volumes: [ollama:/root/.ollama]
+
+volumes:
+  ollama:

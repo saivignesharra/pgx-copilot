@@ -1,0 +1,44 @@
+{
+  "gold": {
+    "cases": 55,
+    "accuracy": 100.0,
+    "sensitivity_actionable": 100.0,
+    "specificity": 100.0,
+    "missed_interactions": 0,
+    "false_alarms": 0,
+    "errors": []
+  },
+  "pharmcat": {
+    "phenotypes_agree": "17/17",
+    "recommendations_agree": "142/142",
+    "recommendation_agreement": 100.0,
+    "differences": []
+  },
+  "coverage": {
+    "reproduced": 2046,
+    "checked": 2046,
+    "untestable": 58,
+    "accuracy": 100.0
+  },
+  "retrieval": {
+    "queries": 517,
+    "recall@1": 62.3,
+    "recall@3": 87.2,
+    "recall@5": 97.9
+  },
+  "verifier": {
+    "clean_reports": 200,
+    "false_positive_rate": 0.0,
+    "detection": {
+      "invented_dose": "200/200",
+      "fake_pmid": "200/200",
+      "bad_citation": "200/200",
+      "omitted_drug": "93/93",
+      "contradiction": "172/172",
+      "foreign_drug": "200/200",
+      "reversed_action": "36/36",
+      "vague_dose_change": "172/172"
+    },
+    "overall_detection": 100.0
+  }
+}

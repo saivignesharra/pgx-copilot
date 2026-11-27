@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGx Copilot — pharmacogenomic medication review</title>
+<meta name="description" content="PGx Copilot flags drug–gene risks from a genetic test and a medication list, and returns CPIC's exact recommendation with its evidence and source.">
+<meta property="og:title" content="PGx Copilot">
+<meta property="og:description" content="Know which medicines a patient's genes make risky, with the guideline to prove it.">
+<meta property="og:image" content="assets/overview-light.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E8E8EA}
+a{color:#1C1C21}a:hover{color:#F2622E}
+@keyframes pgxpulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(2.4);opacity:0}}
+@keyframes pgxfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.pgx-pulse{animation:pgxpulse 1.8s ease-out infinite}
+.pgx-float{animation:pgxfloat 6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.pgx-pulse,.pgx-float{animation:none}}
+
+.shot-tab{height:44px;padding:0 18px;border-radius:999px;border:0;font:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#FFFFFF;color:#4A4A52;transition:background .2s,color .2s}
+.shot-tab[aria-pressed="true"]{background:#1C1C21;color:#FFFFFF}
+.shot-tab:focus-visible,a:focus-visible{outline:2px solid #F2622E;outline-offset:3px}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+@media (max-width: 760px){header nav{display:none !important}}
+@media (max-width: 600px){#helix-wrap{transform:rotate(-14deg) scale(.68) !important}#helix-col{height:420px !important}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="font-family: Outfit, system-ui, sans-serif; color: #1C1C21; background: #E8E8EA; min-height: 100vh; -webkit-font-smoothing: antialiased">
+
+<!-- nav -->
+<header style="max-width: 1200px; margin: 0 auto; padding: 22px 24px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap">
+  <a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 500; font-size: 19px">
+    <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#F2622E"/><path d="M14 9c0 8 12 8 12 11s-12 3-12 11M26 9c0 8-12 8-12 11s12 3 12 11" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M15.5 13.5h9M15.5 26.5h9" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/></svg>
+    PGx Copilot
+  </a>
+  <nav aria-label="Sections" style="display: flex; gap: 22px; flex-wrap: wrap; flex: 1; justify-content: center; font-size: 15px">
+    <a href="#problem" style="text-decoration: none; color: #4A4A52">Why</a>
+    <a href="#how" style="text-decoration: none; color: #4A4A52">How it works</a>
+    <a href="#features" style="text-decoration: none; color: #4A4A52">Features</a>
+    <a href="#results" style="text-decoration: none; color: #4A4A52">Results</a>
+    <a href="#start" style="text-decoration: none; color: #4A4A52">Get started</a>
+  </nav>
+  <a href="#demo" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 999px; background: #1C1C21; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 15px">Watch the demo</a>
+</header>
+
+<!-- hero -->
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 8px 24px 0">
+  <div style="position: relative; overflow: hidden; border-radius: 40px; background: linear-gradient(160deg, #FFFFFF 0%, #F4F4F5 100%); padding: clamp(28px, 5vw, 64px) clamp(22px, 4.5vw, 56px); display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+    <div style="flex: 1 1 440px; min-width: 0; position: relative; z-index: 2">
+      <p style="margin: 0 0 18px; color: #8B8B93; font-size: 17px">Pharmacogenomic medication review, built on CPIC guidelines</p>
+      <h1 style="margin: 0; font-size: clamp(40px, 6vw, 64px); line-height: 1.04; font-weight: 300; letter-spacing: -0.03em; max-width: 12ch">Know which medicines a patient's genes make risky.</h1>
+      <p style="margin: 24px 0 0; font-size: 19px; line-height: 1.55; color: #4A4A52; max-width: 46ch">PGx Copilot reads a genetic test and a medication list, flags each drug–gene risk, and returns CPIC's exact recommendation with its evidence and source. A language model explains it. It never decides it.</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px">
+        <a href="#start" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 999px; background: #F2622E; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 16px">Run it locally</a>
+        <a href="#results" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 999px; background: #FFFFFF; color: #1C1C21; text-decoration: none; font-weight: 500; font-size: 16px; box-shadow: inset 0 0 0 1px #E3E3E6">See the results</a>
+      </div>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 28px; font-size: 13px; color: #4A4A52">
+        <span style="padding: 6px 12px; border-radius: 999px; background: #F4F4F5">Runs on your own machine</span>
+        <span style="padding: 6px 12px; border-radius: 999px; background: #F4F4F5">Local LLM via Ollama</span>
+        <span style="padding: 6px 12px; border-radius: 999px; background: #F4F4F5">Synthetic data only</span>
+      </div>
+    </div>
+
+    <div id="helix-col" style="flex: 1 1 460px; min-width: 0; position: relative; height: 560px" role="img" aria-label="A DNA helix whose large beads are a patient's tested genes; the red one, CYP2C19, changes a medicine">
+      <div id="helix-wrap" style="position: absolute; left: 50%; top: 50%; width: 460px; height: 560px; margin: -280px 0 0 -230px; transform: rotate(-14deg)">
+        <div style="position: absolute; left: 80px; right: 80px; bottom: -6px; height: 40px; border-radius: 50%; background: radial-gradient(closest-side, rgba(120,50,20,.20), transparent)"></div>
+        <div id="helix-layer"></div>
+      </div>
+      <div class="pgx-float" style="position: absolute; z-index: 3; right: 0; top: 56px; padding: 14px 18px; border-radius: 20px; background: rgba(255,255,255,.78); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 30px 60px -30px rgba(28,28,33,.3); border: 1px solid rgba(255,255,255,.9)">
+        <div style="font-size: 13px; color: #4A4A52">CYP2C19</div>
+        <div style="font-size: 30px; font-weight: 300; letter-spacing: -0.02em">Poor <span style="font-size: 14px; color: #8B8B93; font-weight: 400">metabolizer</span></div>
+      </div>
+      <div class="pgx-float" style="position: absolute; z-index: 3; left: 0; bottom: 64px; padding: 14px 18px; border-radius: 20px; background: rgba(255,255,255,.78); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 30px 60px -30px rgba(28,28,33,.3); border: 1px solid rgba(255,255,255,.9); animation-delay: -3s">
+        <div style="display: flex; gap: 10px; align-items: center; font-size: 13px; color: #4A4A52">Most urgent <span style="padding: 3px 10px; border-radius: 999px; background: #FCE3E1; color: #B8231A; font-weight: 500">Change drug</span></div>
+        <div style="font-size: 30px; font-weight: 300; letter-spacing: -0.02em">Clopidogrel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- product shot -->
+<section aria-label="Screens" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 0">
+  <div style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-bottom: 18px">
+          <button type="button" class="shot-tab" data-shot="light" aria-pressed="true">Overview</button>
+      <button type="button" class="shot-tab" data-shot="dark" aria-pressed="false">Dark theme</button>
+      <button type="button" class="shot-tab" data-shot="drawer" aria-pressed="false">Medicine detail</button>
+      <button type="button" class="shot-tab" data-shot="genes" aria-pressed="false">Genes</button>
+      <button type="button" class="shot-tab" data-shot="ask" aria-pressed="false">Ask</button>
+  </div>
+  <div style="border-radius: 28px; background: #FFFFFF; padding: 10px; box-shadow: 0 40px 80px -40px rgba(28,28,33,.35)">
+    <img id="shot-img" src="assets/overview-light.png" alt="Overview in the light theme: helix, gauge, gene activity bars and medicine cards" style="display: block; width: 100%; height: auto; border-radius: 20px">
+  </div>
+  <p id="shot-caption" style="text-align: center; margin: 16px 0 0; color: #8B8B93; font-size: 14px">The overview for patient SYN-0108: three medicines need a closer look.</p>
+</section>
+
+<!-- problem -->
+<section id="problem" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 0">
+  <div style="max-width: 640px">
+    <h2 style="margin: 0; font-size: 44px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">The same drug works differently in different people.</h2>
+    <p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #4A4A52">Genes change how the body activates and clears medicines. CPIC publishes free, peer-reviewed guidance for each gene–drug pair, but applying it by hand across a full medication list is slow and easy to get wrong.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 40px">
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px">
+      <div style="font-size: 13px; color: #8B8B93">CYP2C19 poor metabolizer</div>
+      <div style="font-size: 28px; font-weight: 300; margin-top: 6px">Clopidogrel</div>
+      <p style="margin: 14px 0 0; color: #4A4A52; line-height: 1.55">Little of the active drug forms, raising the risk of heart attack and stroke after a stent. CPIC: use prasugrel or ticagrelor.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px">
+      <div style="font-size: 13px; color: #8B8B93">CYP2D6 ultrarapid metabolizer</div>
+      <div style="font-size: 28px; font-weight: 300; margin-top: 6px">Codeine</div>
+      <p style="margin: 14px 0 0; color: #4A4A52; line-height: 1.55">Too much morphine forms, with a risk of serious toxicity. CPIC: avoid codeine; choose a non-tramadol opioid.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px">
+      <div style="font-size: 13px; color: #8B8B93">HLA-B*57:01 positive</div>
+      <div style="font-size: 28px; font-weight: 300; margin-top: 6px">Abacavir</div>
+      <p style="margin: 14px 0 0; color: #4A4A52; line-height: 1.55">A significantly higher risk of a hypersensitivity reaction. CPIC: abacavir is not recommended.</p>
+    </div>
+  </div>
+</section>
+
+<!-- how it works -->
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 0">
+  <div style="max-width: 640px">
+    <h2 style="margin: 0; font-size: 44px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">Code decides. The model explains.</h2>
+    <p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #4A4A52">Every recommendation is fixed by deterministic code tested against the CPIC tables before any language model runs. The model only puts it into words, and a verifier checks every sentence.</p>
+  </div>
+  <div style="margin-top: 40px; border-radius: 28px; background: #F4F4F5; padding: 28px">
+    <div style="font-size: 14px; color: #8B8B93; margin-bottom: 14px">Deterministic engine, no LLM</div>
+    <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+      <li style="background: #FFFFFF; border-radius: 18px; padding: 20px"><div style="font-size: 13px; color: #F2622E; font-weight: 500">1</div><div style="font-size: 19px; font-weight: 500; margin-top: 4px">Read the results</div><p style="margin: 6px 0 0; color: #4A4A52; font-size: 15px; line-height: 1.5">FHIR bundles, PharmCAT reports or patient JSON.</p></li>
+      <li style="background: #FFFFFF; border-radius: 18px; padding: 20px"><div style="font-size: 13px; color: #F2622E; font-weight: 500">2</div><div style="font-size: 19px; font-weight: 500; margin-top: 4px">Work out phenotypes</div><p style="margin: 6px 0 0; color: #4A4A52; font-size: 15px; line-height: 1.5">*2/*2 becomes poor metabolizer, from CPIC tables.</p></li>
+      <li style="background: #FFFFFF; border-radius: 18px; padding: 20px"><div style="font-size: 13px; color: #F2622E; font-weight: 500">3</div><div style="font-size: 19px; font-weight: 500; margin-top: 4px">Match the advice</div><p style="margin: 6px 0 0; color: #4A4A52; font-size: 15px; line-height: 1.5">By gene keys and clinical context, such as indication.</p></li>
+      <li style="background: #FFFFFF; border-radius: 18px; padding: 20px; box-shadow: inset 0 0 0 2px #F2622E"><div style="font-size: 13px; color: #F2622E; font-weight: 500">4</div><div style="font-size: 19px; font-weight: 500; margin-top: 4px">Findings</div><p style="margin: 6px 0 0; color: #4A4A52; font-size: 15px; line-height: 1.5">Action, evidence strength and PubMed source.</p></li>
+    </ol>
+  </div>
+  <div style="margin-top: 12px; border-radius: 28px; background: #FFFFFF; padding: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+    <div><div style="font-size: 14px; color: #8B8B93">Agent layer</div><div style="font-size: 19px; font-weight: 500; margin-top: 8px">A local LLM drafts the report</div><p style="margin: 6px 0 0; color: #4A4A52; font-size: 15px; line-height: 1.5">Qwen 2.5 7B through Ollama, or any OpenAI-compatible API.</p></div>
+    <div><div style="font-size: 14px; color: #8B8B93">Verifier</div><div style="font-size: 19px; font-weight: 500; margin-top: 8px">Every sentence is checked</div><p style="margin: 6px 0 0; color: #4A4A52; font-size: 15px; line-height: 1.5">Invented doses, PMIDs, drugs or contradictions are rejected.</p></div>
+    <div><div style="font-size: 14px; color: #8B8B93">Fallback</div><div style="font-size: 19px; font-weight: 500; margin-top: 8px">CPIC's own words</div><p style="margin: 6px 0 0; color: #4A4A52; font-size: 15px; line-height: 1.5">A rejected draft is replaced by the guideline text, with the reasons.</p></div>
+  </div>
+</section>
+
+<!-- features -->
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 0">
+  <h2 style="margin: 0; font-size: 44px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; max-width: 640px">Built for the moment of prescribing.</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 40px">
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px"><div style="font-size: 21px; font-weight: 500">A helix you can read</div><p style="margin: 10px 0 0; color: #4A4A52; line-height: 1.55">Each glossy bead is a tested gene, coloured by what it means for this patient. Drag to turn it; click a bead to open the gene.</p></div>
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px"><div style="font-size: 21px; font-weight: 500">What if</div><p style="margin: 10px 0 0; color: #4A4A52; line-height: 1.55">Change a genotype or the reason a drug is prescribed, and compare CPIC's advice side by side.</p></div>
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px"><div style="font-size: 21px; font-weight: 500">Where each gene sits</div><p style="margin: 10px 0 0; color: #4A4A52; line-height: 1.55">Alleles coloured by function, and a marker on the scale from poor to ultrarapid metabolizer.</p></div>
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px"><div style="font-size: 21px; font-weight: 500">A report for the record</div><p style="margin: 10px 0 0; color: #4A4A52; line-height: 1.55">A plain-English review with every recommendation cited, as a one-page PDF.</p></div>
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px"><div style="font-size: 21px; font-weight: 500">Chat that shows its working</div><p style="margin: 10px 0 0; color: #4A4A52; line-height: 1.55">Questions are answered by calling the engine, and every tool call is shown with the answer.</p></div>
+    <div style="background: #FFFFFF; border-radius: 26px; padding: 28px"><div style="font-size: 21px; font-weight: 500">Speaks the lab's formats</div><p style="margin: 10px 0 0; color: #4A4A52; line-height: 1.55">Reads FHIR and PharmCAT output, and exposes its tools over MCP and a REST API.</p></div>
+  </div>
+</section>
+
+<!-- results -->
+<section id="results" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 0">
+  <div style="border-radius: 40px; background: #1C1C21; color: #FFFFFF; padding: 56px">
+    <h2 style="margin: 0; font-size: 44px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; max-width: 640px">No recommendation errors. No missed interactions.</h2>
+    <p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #C4C4CA; max-width: 60ch">Checked three independent ways, on CPIC data pinned to 2026-10-16. Every number is reproduced by one command, and CI fails if any of them slips.</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px 24px; margin-top: 48px">
+      <div><div style="font-size: 64px; font-weight: 200; letter-spacing: -0.04em; line-height: 1">100%</div><p style="margin: 10px 0 0; color: #C4C4CA; line-height: 1.45">of 55 hand-written clinical cases, with 0 missed interactions</p></div>
+      <div><div style="font-size: 64px; font-weight: 200; letter-spacing: -0.04em; line-height: 1">142/142</div><p style="margin: 10px 0 0; color: #C4C4CA; line-height: 1.45">recommendations agree with PharmCAT, an independent tool</p></div>
+      <div><div style="font-size: 64px; font-weight: 200; letter-spacing: -0.04em; line-height: 1">2,046</div><p style="margin: 10px 0 0; color: #C4C4CA; line-height: 1.45">CPIC recommendations, every testable one, rebuilt from a genotype</p></div>
+      <div><div style="font-size: 64px; font-weight: 200; letter-spacing: -0.04em; line-height: 1">100%</div><p style="margin: 10px 0 0; color: #C4C4CA; line-height: 1.45">of injected errors caught by the verifier, across 8 types</p></div>
+      <div><div style="font-size: 64px; font-weight: 200; letter-spacing: -0.04em; line-height: 1">97.9%</div><p style="margin: 10px 0 0; color: #C4C4CA; line-height: 1.45">guideline search finds the exact passage in its top 5</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- demo -->
+<section id="demo" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 0">
+  <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+    <div style="flex: 1 1 320px; min-width: 0">
+      <h2 style="margin: 0; font-size: 44px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">See it in 26 seconds.</h2>
+      <p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #4A4A52">An 83-year-old on four medicines. Her CYP2C19 result makes clopidogrel ineffective after a stent. The app finds it, explains it, and shows what the advice would be with a normal result.</p>
+    </div>
+    <div style="flex: 2 1 560px; min-width: 0; border-radius: 28px; background: #FFFFFF; padding: 10px; box-shadow: 0 40px 80px -40px rgba(28,28,33,.35)">
+      <img src="assets/demo.gif" alt="Walkthrough: the helix builds, a medicine opens, a what-if result flips the advice, then genes, theme switch and chat" style="display: block; width: 100%; height: auto; border-radius: 20px">
+    </div>
+  </div>
+</section>
+
+<!-- stack + limits -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+  <div style="background: #FFFFFF; border-radius: 26px; padding: 32px">
+    <h3 style="margin: 0; font-size: 24px; font-weight: 400">Built with</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; font-size: 14px">
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">Python</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">FastAPI</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">SQLite</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">CPIC via ClinPGx</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">PharmCAT</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">BM25 retrieval</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">Model Context Protocol</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">Ollama</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">HTML, CSS, JavaScript</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">ReportLab</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">Docker</span>
+      <span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F5">GitHub Actions</span>
+    </div>
+  </div>
+  <div style="background: #FFFFFF; border-radius: 26px; padding: 32px">
+    <h3 style="margin: 0; font-size: 24px; font-weight: 400">What it doesn't do yet</h3>
+    <ul style="margin: 18px 0 0; padding-left: 18px; color: #4A4A52; line-height: 1.6">
+      <li>It hasn't been evaluated on a real language model; the harness is ready.</li>
+      <li>The verifier is pattern-based, not semantic.</li>
+      <li>Gold cases await independent clinical review.</li>
+      <li>Warfarin is flagged for a dosing calculator, not dosed.</li>
+      <li>Raw VCF files go through PharmCAT first.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- get started -->
+<section id="start" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 0">
+  <div style="border-radius: 40px; background: #FFFFFF; padding: 56px; display: flex; flex-wrap: wrap; gap: 40px">
+    <div style="flex: 1 1 320px; min-width: 0">
+      <h2 style="margin: 0; font-size: 44px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">Run it in two minutes.</h2>
+      <p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #4A4A52">You need Python 3.10 or newer. Everything runs on your machine; add Ollama to turn on chat.</p>
+    </div>
+    <div style="flex: 1 1 460px; min-width: 0">
+      <pre style="margin: 0; padding: 24px; border-radius: 20px; background: #1C1C21; color: #F4F4F5; font-size: 14px; line-height: 1.8; overflow-x: auto; white-space: pre"><span style="color: #85858D">python -m venv .venv</span>
+.venv\Scripts\activate
+pip install -r requirements.txt
+python -m uvicorn api.main:app
+<span style="color: #85858D">ollama pull qwen2.5:7b   # optional, for chat</span></pre>
+      <p style="margin: 14px 0 0; color: #8B8B93; font-size: 14px">Then open localhost:8000. On macOS or Linux, activate with source .venv/bin/activate.</p>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 48px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; color: #4A4A52; font-size: 14px; line-height: 1.6">
+  <div style="max-width: 520px">
+    <div style="font-weight: 500; color: #1C1C21">Built by Arra Sai Vignesh</div>
+    <div>MSc Artificial Intelligence, University of Surrey</div>
+    <a href="https://github.com/saivignesharra" style="color: #1C1C21">github.com/saivignesharra</a>
+  </div>
+  <div style="max-width: 520px; color: #8B8B93">CPIC data via ClinPGx and PharmCAT, CC BY-SA 4.0. Decision support for clinician review only, using synthetic patients. Not a medical device.</div>
+</footer>
+
+</div>
+<script>
+// Screens gallery
+const SHOTS = {
+  light: ["assets/overview-light.png", "Overview in the light theme: helix, gauge, gene activity bars and medicine cards", "The overview for patient SYN-0108: three medicines need a closer look."],
+  dark: ["assets/overview-dark.png", "Overview in the dark theme with a red-glow helix", "The same review in the dark theme."],
+  drawer: ["assets/drawer.png", "Clopidogrel detail drawer with CPIC advice and a what-if comparison", "What if: a normal CYP2C19 result would flip clopidogrel to no change."],
+  genes: ["assets/genes.png", "Gene cards with allele function and a poor-to-ultrarapid scale", "Each gene's alleles, phenotype and place on its function scale."],
+  ask: ["assets/ask.png", "Chat answering a what-if question with the tool call shown", "Chat answers through the engine and shows every tool call."],
+};
+document.querySelectorAll(".shot-tab").forEach((b) => b.addEventListener("click", () => {
+  const [src, alt, caption] = SHOTS[b.dataset.shot];
+  const img = document.getElementById("shot-img");
+  img.src = src; img.alt = alt;
+  document.getElementById("shot-caption").textContent = caption;
+  document.querySelectorAll(".shot-tab").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+}));
+
+// Hero helix: glossy beads, gene beads in pearl, the one that changes a medicine in red
+(function () {
+  const layer = document.getElementById("helix-layer");
+  const steps = 34, height = 500, top = 30, cx = 230, radius = 118, turns = 2;
+  const genes = { 5: "change", 9: "none", 13: "none", 17: "none", 21: "none", 25: "none", 29: "none" };
+  const looks = {
+    coral: "radial-gradient(circle at 35% 30%, #FFE3D6, #F47A4B 55%, #B8380F)",
+    change: "radial-gradient(circle at 35% 30%, #FFC2BC, #E2392D 55%, #8E1510)",
+    none: "radial-gradient(circle at 35% 30%, #FFFFFF, #ECECF0 55%, #A9A9B2)",
+  };
+  const add = (style, cls) => { const d = document.createElement("div"); d.style.cssText = style; if (cls) d.className = cls; layer.appendChild(d); };
+  const bead = (x, y, size, look, z, ring) => add(`position:absolute;left:${x - size / 2}px;top:${y - size / 2}px;width:${size}px;height:${size}px;border-radius:50%;background:${look};box-shadow:${ring ? "0 0 0 2px #fff," : ""}0 6px 14px -6px rgba(120,50,20,.45);opacity:${0.55 + 0.45 * (z + 1) / 2};z-index:${10 + Math.round((z + 1) * 20)}`);
+  for (let i = 0; i < steps; i++) {
+    const t = i / (steps - 1), theta = t * turns * Math.PI * 2, y = top + t * height, gene = genes[i];
+    const ends = [0, Math.PI].map((p) => ({ x: cx + Math.sin(theta + p) * radius, z: Math.cos(theta + p) }));
+    const rung = gene === "change" ? "rgba(226,57,45,.55)" : gene ? "rgba(169,169,178,.5)" : "rgba(242,98,46,.22)";
+    add(`position:absolute;left:${Math.min(ends[0].x, ends[1].x)}px;top:${y - 1.5}px;width:${Math.abs(ends[1].x - ends[0].x)}px;height:3px;border-radius:3px;background:${rung};z-index:1`);
+    ends.forEach((e) => {
+      const size = (gene ? 30 : 18) * (0.7 + 0.3 * (e.z + 1) / 2);
+      bead(e.x, y, size, gene ? looks[gene] : looks.coral, e.z, !!gene);
+      if (gene === "change" && e.z > 0) add(`position:absolute;left:${e.x - size / 2}px;top:${y - size / 2}px;width:${size}px;height:${size}px;border-radius:50%;border:2px solid #E2392D;z-index:60;pointer-events:none`, "pgx-pulse");
+    });
+    if (i < steps - 1) {
+      const mid = theta + (turns * Math.PI * 2) / (steps - 1) / 2;
+      [0, Math.PI].forEach((p) => {
+        const x = cx + Math.sin(mid + p) * radius, z = Math.cos(mid + p);
+        bead(x, y + height / (steps - 1) / 2, 13 * (0.7 + 0.3 * (z + 1) / 2), looks.coral, z, false);
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>

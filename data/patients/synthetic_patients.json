@@ -1,0 +1,6818 @@
+[
+  {
+    "id": "SYN-0001",
+    "age": 45,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0002",
+    "age": 66,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*4/*10",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "positive",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0003",
+    "age": 58,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1905+1G>A (*2A)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0004",
+    "age": 32,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0005",
+    "age": 56,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0006",
+    "age": 85,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1x2/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*3C",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0007",
+    "age": 53,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*3/*17",
+      "CYP2D6": "*4/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0008",
+    "age": 86,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0009",
+    "age": 37,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*2",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0010",
+    "age": 28,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "celecoxib",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0011",
+    "age": 49,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0012",
+    "age": 50,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*4/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0013",
+    "age": 63,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0014",
+    "age": 66,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0015",
+    "age": 73,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1905+1G>A (*2A)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0016",
+    "age": 69,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0017",
+    "age": 29,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*4/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0018",
+    "age": 84,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0019",
+    "age": 48,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0020",
+    "age": 67,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0021",
+    "age": 24,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0022",
+    "age": 90,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "abacavir",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0023",
+    "age": 62,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*3",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0024",
+    "age": 53,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0025",
+    "age": 55,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0026",
+    "age": 30,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0027",
+    "age": 24,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0028",
+    "age": 28,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*17/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0029",
+    "age": 25,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*5",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0030",
+    "age": 78,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0031",
+    "age": 87,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0032",
+    "age": 77,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "positive"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0033",
+    "age": 75,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*2/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0034",
+    "age": 34,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*2/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "abacavir",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0035",
+    "age": 26,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0036",
+    "age": 66,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0037",
+    "age": 63,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0038",
+    "age": 23,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*14/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0039",
+    "age": 36,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "fluorouracil",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0040",
+    "age": 35,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*17/*17",
+      "CYP2D6": "*2/*5",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0041",
+    "age": 74,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0042",
+    "age": 47,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1x2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0043",
+    "age": 31,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2x2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0044",
+    "age": 76,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*4/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*2",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0045",
+    "age": 65,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*4/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0046",
+    "age": 53,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0047",
+    "age": 29,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*17/*17",
+      "CYP2D6": "*4/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0048",
+    "age": 80,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0049",
+    "age": 76,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0050",
+    "age": 83,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0051",
+    "age": 74,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*2/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0052",
+    "age": 78,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0053",
+    "age": 54,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2x2/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*5",
+      "TPMT": "*1/*2",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0054",
+    "age": 64,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0055",
+    "age": 23,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0056",
+    "age": 24,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "c.1129-5923C>G, c.1236G>A (HapB3)/c.1905+1G>A (*2A)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0057",
+    "age": 65,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*10/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0058",
+    "age": 33,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0059",
+    "age": 67,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0060",
+    "age": 76,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0061",
+    "age": 81,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0062",
+    "age": 27,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0063",
+    "age": 64,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0064",
+    "age": 88,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0065",
+    "age": 70,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*4/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0066",
+    "age": 43,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0067",
+    "age": 87,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0068",
+    "age": 49,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0069",
+    "age": 54,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*2/*3",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0070",
+    "age": 34,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "celecoxib",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0071",
+    "age": 90,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "celecoxib",
+        "indication": null
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0072",
+    "age": 32,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1x2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0073",
+    "age": 49,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1679T>G (*13)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0074",
+    "age": 54,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2x2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "omeprazole",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0075",
+    "age": 88,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0076",
+    "age": 19,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0077",
+    "age": 69,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "positive",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0078",
+    "age": 33,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2x2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0079",
+    "age": 25,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0080",
+    "age": 23,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "positive"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0081",
+    "age": 40,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0082",
+    "age": 30,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*4/*10",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*5",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "positive",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0083",
+    "age": 56,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0084",
+    "age": 25,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0085",
+    "age": 42,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0086",
+    "age": 90,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0087",
+    "age": 22,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0088",
+    "age": 82,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*1/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "positive",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0089",
+    "age": 78,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0090",
+    "age": 20,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*4/*10",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*14/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0091",
+    "age": 61,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*10/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0092",
+    "age": 29,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*2x2",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0093",
+    "age": 39,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0094",
+    "age": 43,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0095",
+    "age": 70,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1679T>G (*13)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "positive"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0096",
+    "age": 90,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*4/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0097",
+    "age": 57,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0098",
+    "age": 41,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0099",
+    "age": 32,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0100",
+    "age": 39,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*4/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0101",
+    "age": 53,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "omeprazole",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0102",
+    "age": 29,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*2",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0103",
+    "age": 35,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "amitriptyline",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0104",
+    "age": 18,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*17/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*15/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0105",
+    "age": 76,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*2/*2",
+      "CYP2D6": "*5/*10",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0106",
+    "age": 46,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0107",
+    "age": 39,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0108",
+    "age": 83,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*2/*2",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0109",
+    "age": 19,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1x2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0110",
+    "age": 57,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*5",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*5",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0111",
+    "age": 21,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*15/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0112",
+    "age": 78,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0113",
+    "age": 29,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1x2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0114",
+    "age": 85,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*4/*5",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*14/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0115",
+    "age": 51,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2x2/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0116",
+    "age": 23,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*2",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0117",
+    "age": 65,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1x2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0118",
+    "age": 45,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2x2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0119",
+    "age": 90,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0120",
+    "age": 48,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0121",
+    "age": 25,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*4/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "positive"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0122",
+    "age": 66,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*4/*10",
+      "CYP2C9": "*2/*3",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0123",
+    "age": 51,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*41/*41",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0124",
+    "age": 51,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*4/*5",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0125",
+    "age": 48,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*3/*3",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0126",
+    "age": 65,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.2846A>T",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0127",
+    "age": 22,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0128",
+    "age": 19,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0129",
+    "age": 48,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*3/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "positive",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "celecoxib",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0130",
+    "age": 80,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*17/*17",
+      "CYP2D6": "*1/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0131",
+    "age": 48,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0132",
+    "age": 19,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0133",
+    "age": 79,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*2",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0134",
+    "age": 42,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0135",
+    "age": 71,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0136",
+    "age": 41,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*10",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0137",
+    "age": 20,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "positive"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0138",
+    "age": 34,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0139",
+    "age": 56,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*2",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0140",
+    "age": 48,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*5",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0141",
+    "age": 30,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*4/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0142",
+    "age": 66,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0143",
+    "age": 73,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1x2/*10",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0144",
+    "age": 76,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*10",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0145",
+    "age": 60,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0146",
+    "age": 42,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0147",
+    "age": 31,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*4/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0148",
+    "age": 44,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0149",
+    "age": 21,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1x2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*5",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0150",
+    "age": 67,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*5",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0151",
+    "age": 66,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*2/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0152",
+    "age": 26,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*10",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0153",
+    "age": 67,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0154",
+    "age": 44,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.2846A>T",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0155",
+    "age": 27,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "celecoxib",
+        "indication": null
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0156",
+    "age": 23,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0157",
+    "age": 55,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0158",
+    "age": 73,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0159",
+    "age": 69,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0160",
+    "age": 38,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*2x2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0161",
+    "age": 66,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1x2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0162",
+    "age": 33,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0163",
+    "age": 54,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "celecoxib",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0164",
+    "age": 82,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*15/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0165",
+    "age": 30,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0166",
+    "age": 90,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0167",
+    "age": 67,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "metformin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0168",
+    "age": 83,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1129-5923C>G, c.1236G>A (HapB3)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0169",
+    "age": 76,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "metoprolol",
+        "indication": null
+      },
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0170",
+    "age": 79,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "fluorouracil",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0171",
+    "age": 81,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2x2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0172",
+    "age": 46,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*2/*17",
+      "CYP2D6": "*1/*1",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "amitriptyline",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0173",
+    "age": 78,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0174",
+    "age": 81,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0175",
+    "age": 62,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0176",
+    "age": 58,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*5",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0177",
+    "age": 68,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*5/*41",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tramadol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0178",
+    "age": 40,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*4/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0179",
+    "age": 73,
+    "sex": "M",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0180",
+    "age": 26,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0181",
+    "age": 22,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "capecitabine",
+        "indication": "cancer"
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0182",
+    "age": 67,
+    "sex": "M",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*17/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0183",
+    "age": 78,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*3",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      }
+    ]
+  },
+  {
+    "id": "SYN-0184",
+    "age": 23,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "citalopram",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      },
+      {
+        "name": "furosemide",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0185",
+    "age": 26,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "azathioprine",
+        "indication": "autoimmune"
+      },
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0186",
+    "age": 46,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "abacavir",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "celecoxib",
+        "indication": null
+      },
+      {
+        "name": "paracetamol",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0187",
+    "age": 30,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "allopurinol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0188",
+    "age": 59,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "celecoxib",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      },
+      {
+        "name": "levothyroxine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0189",
+    "age": 58,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*4/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*14/*15",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1905+1G>A (*2A)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "omeprazole",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0190",
+    "age": 56,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*2/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      },
+      {
+        "name": "abacavir",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0191",
+    "age": 24,
+    "sex": "M",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*14",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "positive",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "atorvastatin",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0192",
+    "age": 85,
+    "sex": "F",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*3",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "indication": null
+      },
+      {
+        "name": "phenytoin",
+        "indication": "PHT naive"
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0193",
+    "age": 37,
+    "sex": "F",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*41",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/c.1905+1G>A (*2A)",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "salbutamol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0194",
+    "age": 66,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0195",
+    "age": 41,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*4/*5",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "simvastatin",
+        "indication": null
+      },
+      {
+        "name": "ondansetron",
+        "indication": "nausea"
+      },
+      {
+        "name": "abacavir",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0196",
+    "age": 61,
+    "sex": "M",
+    "egfr": 80,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*3",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "c.1679T>G (*13)/c.2846A>T",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "indication": "CVI ACS PCI"
+      },
+      {
+        "name": "carbamazepine",
+        "indication": "CBZ naive"
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      },
+      {
+        "name": "amlodipine",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0197",
+    "age": 36,
+    "sex": "F",
+    "egfr": 65,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1x2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*1/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "tamoxifen",
+        "indication": null
+      },
+      {
+        "name": "allopurinol",
+        "indication": null
+      },
+      {
+        "name": "bisoprolol",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0198",
+    "age": 52,
+    "sex": "F",
+    "egfr": 35,
+    "genotype": {
+      "CYP2C19": "*1/*1",
+      "CYP2D6": "*1/*4",
+      "CYP2C9": "*1/*2",
+      "SLCO1B1": "*1/*1",
+      "TPMT": "*3A/*3A",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "rosuvastatin",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0199",
+    "age": 26,
+    "sex": "F",
+    "egfr": 50,
+    "genotype": {
+      "CYP2C19": "*1/*2",
+      "CYP2D6": "*2/*4",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*5",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "positive",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "sertraline",
+        "indication": null
+      },
+      {
+        "name": "warfarin",
+        "indication": null
+      },
+      {
+        "name": "ramipril",
+        "indication": null
+      }
+    ]
+  },
+  {
+    "id": "SYN-0200",
+    "age": 86,
+    "sex": "M",
+    "egfr": 95,
+    "genotype": {
+      "CYP2C19": "*1/*17",
+      "CYP2D6": "*1/*2",
+      "CYP2C9": "*1/*1",
+      "SLCO1B1": "*1/*15",
+      "TPMT": "*1/*1",
+      "NUDT15": "*1/*1",
+      "DPYD": "Reference/Reference",
+      "HLA-B *57:01": "negative",
+      "HLA-B *58:01": "negative",
+      "HLA-B *15:02": "negative"
+    },
+    "medications": [
+      {
+        "name": "fluorouracil",
+        "indication": null
+      },
+      {
+        "name": "codeine",
+        "indication": null
+      },
+      {
+        "name": "aspirin",
+        "indication": null
+      }
+    ]
+  }
+]

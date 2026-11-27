@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PGx Copilot</title>
+  <meta name="description" content="Pharmacogenomic medication review using CPIC guidelines">
+  <link rel="preload" href="/static/fonts/outfit-latin-200-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script>
+    document.documentElement.dataset.theme = localStorage.getItem("pgx-theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+</head>
+<body>
+<div class="app">
+
+  <aside class="rail">
+    <div class="brand" id="brand"></div>
+    <nav class="nav" aria-label="Sections">
+      <span class="pill" aria-hidden="true"></span>
+      <button data-view="overview" aria-current="page"><span class="ico"></span><span class="tip">Overview</span></button>
+      <button data-view="medicines"><span class="ico"></span><span class="tip">Medicines</span></button>
+      <button data-view="genes"><span class="ico"></span><span class="tip">Genes</span></button>
+      <button data-view="report"><span class="ico"></span><span class="tip">Report</span></button>
+      <button data-view="ask"><span class="ico"></span><span class="tip">Ask</span></button>
+    </nav>
+    <div class="rail-bottom">
+      <button class="icon-btn" id="theme" aria-label="Switch to dark theme"></button>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <button class="patient-switch" id="switch" aria-haspopup="listbox" aria-expanded="false">
+        <span class="avatar" id="avatar">–</span>
+        <span><b id="pid">Loading…</b><small id="pmeta"></small></span>
+      </button>
+      <button class="btn" id="upload-open"><span class="ico-upload"></span>Upload results</button>
+      <span class="spacer"></span>
+      <span class="status" id="status"><i></i><span>Checking model…</span></span>
+    </header>
+
+    <!-- Overview -->
+    <section class="view active" id="view-overview" aria-label="Overview">
+      <div class="overview">
+        <article class="hero">
+          <div class="hero-copy">
+            <p id="hero-who"></p>
+            <h1 id="hero-line"></h1>
+            <div class="big" aria-live="polite"><span id="hero-count">0</span><small id="hero-unit"></small></div>
+          </div>
+          <div class="helix" id="helix" role="img" aria-label="DNA helix: each coloured bead is one of the patient's tested genes"></div>
+          <div class="bead-tip" id="bead-tip"></div>
+          <button class="glass glass-b" id="glass-gene"></button>
+          <button class="glass glass-c" id="glass-tested"></button>
+          <button class="glass glass-a" id="glass-med"></button>
+          <span class="helix-hint">Drag to turn, click a bead to open its gene</span>
+        </article>
+
+        <div class="side">
+          <article class="card">
+            <h3>Medicines reviewed</h3>
+            <p class="sub">Those with a CPIC gene guideline</p>
+            <div class="gauge" id="gauge"></div>
+          </article>
+          <article class="card">
+            <h3>Gene activity</h3>
+            <p class="sub">Where each gene sits between low and high function</p>
+            <div class="bars-wrap">
+              <div class="bars-scale" aria-hidden="true"><span>High</span><span>Normal</span><span>Low</span></div>
+              <div class="bars" id="bars"></div>
+            </div>
+          </article>
+          <article class="card" id="alerts-card">
+            <h3>Things to check</h3>
+            <div class="alerts" id="alerts"></div>
+          </article>
+        </div>
+
+        <div class="meds-strip">
+          <div class="section-head">
+            <h2>Medicines</h2>
+            <button class="link-btn" data-goto="medicines">See all medicines</button>
+          </div>
+          <div class="med-grid" id="meds-top"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medicines -->
+    <section class="view" id="view-medicines" aria-label="Medicines">
+      <div class="section-head">
+        <h2>Medicines</h2>
+        <p>Open one to see why, the evidence, and what would change with a different result</p>
+      </div>
+      <div class="med-grid" id="meds-all"></div>
+      <p class="no-guideline" id="no-guideline"></p>
+    </section>
+
+    <!-- Genes -->
+    <section class="view" id="view-genes" aria-label="Genes">
+      <div class="section-head">
+        <h2>Genes</h2>
+        <p>Tested results and what they mean for this patient</p>
+      </div>
+      <div class="gene-grid" id="genes"></div>
+    </section>
+
+    <!-- Report -->
+    <section class="view" id="view-report" aria-label="Report">
+      <div class="report-layout">
+        <article class="card doc" id="doc"></article>
+        <aside class="report-side">
+          <div class="card">
+            <h3>Share this review</h3>
+            <p class="sub">A one-page PDF for the patient record</p>
+            <div style="display:grid;gap:10px;margin-top:16px">
+              <button class="btn dark" id="pdf"></button>
+              <button class="btn" id="json"></button>
+            </div>
+          </div>
+          <div class="card" id="report-meta"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Ask -->
+    <section class="view" id="view-ask" aria-label="Ask">
+      <div class="chat" id="chat"></div>
+    </section>
+  </main>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title"></aside>
+
+<div class="modal" id="upload" role="dialog" aria-modal="true" aria-labelledby="upload-title">
+  <div class="card">
+    <div class="drawer-head">
+      <div>
+        <h3 id="upload-title" style="font-size:22px;font-weight:400">Upload genetic results</h3>
+        <p class="sub">FHIR bundle, PharmCAT report or outside-call file, or patient JSON</p>
+      </div>
+      <button class="icon-btn" id="upload-close" aria-label="Close"></button>
+    </div>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".json,.tsv,.txt" class="sr-only">
+      <span id="drop-ico"></span>
+      <b id="drop-title">Drop a file here or choose one</b>
+      <span id="drop-sub">Nothing leaves this computer except to your local server</span>
+    </label>
+    <div id="upload-details" hidden>
+      <div class="field">
+        <label for="med-entry">Medicines</label>
+        <div class="med-input" id="med-chips">
+          <input id="med-entry" list="drug-list" placeholder="Type a medicine and press Enter">
+        </div>
+        <datalist id="drug-list"></datalist>
+      </div>
+      <div class="field">
+        <label for="age">Age</label>
+        <input class="select" id="age" type="number" min="0" max="120" style="max-width:120px">
+      </div>
+    </div>
+    <p class="error" id="upload-error" hidden></p>
+    <div class="modal-actions">
+      <button class="btn" id="upload-cancel">Cancel</button>
+      <button class="btn primary" id="upload-go" disabled>Review patient</button>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>
