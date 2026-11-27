@@ -537,9 +537,9 @@ function renderChat() {
   if (!state.health?.llm_available) {
     box.innerHTML = `<div class="offline card">
       <div style="width:120px;height:120px">${pill("STANDARD", 120)}</div>
-      <h2>Connect a language model to ask questions</h2>
-      <p>Chat answers questions about this patient using the same CPIC tools as the review. Start Ollama with <code>ollama pull qwen2.5:7b</code>, then reload this page.</p>
-      <p>Everything else works without it.</p></div>`;
+      <h2>Chat isn't switched on in this version</h2>
+      <p>Chat answers questions about a patient using the same CPIC tools as the review, through a language model. This deployment runs without one.</p>
+      <p>Everything else, including the review, what-if, genes and the PDF report, works as normal.</p></div>`;
     return;
   }
   box.innerHTML = `<div class="messages" id="messages"></div>
